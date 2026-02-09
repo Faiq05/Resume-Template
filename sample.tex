@@ -1,0 +1,173 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Faiq A. Ansari} \\ \vspace{1pt}
+    \small +91-9372294464 $|$ \href{mailto:faiqansari2005@gmail.com}{\underline{faiqansari2005@gmail.com}} $|$ 
+    \href{https://github.com/Faiq05}{\underline{github.com/Faiq05}} $|$
+    Mumbai, India
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+Solution-driven developer with hands-on experience building intelligent applications across desktop, IoT, and data science domains. Skilled in combining software, hardware, and AI to create practical, user-focused solutions from real-time alert systems to visual analytics dashboards. Strong foundation in Python, embedded programming, cloud integration, and modern development practices.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {SIES Graduate School of Technology}{Mumbai, India}
+      {Bachelor of Engineering in Artificial Intelligence \& Data Science}{CGPA: 7.7/10}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Deep Learning Intern}{Bhabha Atomic Research Center}
+      {Medical Image Processing \& Computer Vision}{}
+      \resumeItemListStart
+        \resumeItem{Developed medical image segmentation solutions using PyTorch and U-Net models for automated diagnostic imaging}
+        \resumeItem{Implemented DICOM processing pipelines and CNN architectures for nuclear research applications}
+      \resumeItemListEnd
+\vspace{2mm}
+    \resumeSubheading
+      {Research Analyst}{Bhumi Bharat Harit Urja Management \& Innovations Pvt Ltd}
+      {Sustainable Technologies and Carbon Advisory Division}{}
+      \resumeItemListStart
+        \resumeItem{Conducted sustainability research and carbon management analysis for environmental solutions and waste-to-energy initiatives}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    
+      \resumeProjectHeading
+          {\textbf{PYQ Research Agent} $|$ \emph{Python, LLM Integration, Vertex AI, Multi-Agent Systems, Web Scraping}}{}
+          \resumeItemListStart
+            \resumeItem{Built intelligent AI agent that automates exam preparation by searching web for previous year questions and extracting using LLMs}
+            \resumeItem{Implemented pipeline orchestration to organize questions into module-wise banks with duplicate detection and PDF generation}
+            \resumeItem{Integrated Google Gemini API and designed multi-agent workflow reducing hours of manual work into minutes}
+          \resumeItemListEnd
+\vspace{2mm}
+      \resumeProjectHeading
+          {\textbf{ParseNest - PDF Data Extraction Tool} $|$ \emph{Python, OCR, OpenCV, PyQt5, Computer Vision, Threading}}{}
+          \resumeItemListStart
+            \resumeItem{Developed desktop application to extract text, images, and tables from PDFs using OCR and computer vision techniques}
+            \resumeItem{Implemented image preprocessing algorithms with OpenCV to enhance accuracy on scanned documents}
+            \resumeItem{Built multi-threaded processing system with intuitive GUI for seamless PDF processing and data export}
+          \resumeItemListEnd
+\vspace{2mm}
+
+      \resumeProjectHeading
+          {\textbf{Text-to-SQL LLM Model} $|$ \emph{Python, Transformers, Deep Learning, SQLAlchemy, Model Fine-Tuning}}{}
+          \resumeItemListStart
+            \resumeItem{Fine-tuned T5 transformer model for natural language to SQL conversion achieving 95\%+ accuracy}
+            \resumeItem{Built comprehensive training and evaluation pipeline with extensive performance metrics}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C++, SQL, MATLAB} \\
+     \textbf{Frameworks \& Libraries}{: PyTorch, TensorFlow, OpenCV, PyQt5, Pandas, NumPy, Matplotlib} \\
+     \textbf{AI/ML}{: Machine Learning, Deep Learning, NLP, Computer Vision, Transformers, CNN, LSTM} \\
+     \textbf{Development Tools}{: Git, Jupyter, Google Colab, VS Code, Docker} \\
+     \textbf{Embedded \& IoT}{: Arduino, ESP32, GSM/GPRS, Embedded C++} \\
+     \textbf{Cloud \& Deployment}{: Vertex AI, Hugging Face, Google Cloud Platform} \\
+     \textbf{Data \& Databases}{: SQL, SQLAlchemy, MongoDB, Data Visualization, Tableau, Power BI}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
